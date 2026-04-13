@@ -75,41 +75,41 @@ const Projects = () => {
     el.innerText = "";
   };
 
-  const projects = [
+ const projects = [
   {
-    name: "Landing Page",
-    type: "Web App",
-    image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+    name: "AI Battle Arena",
+    type: "AI / Web App",
+    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995",
     slug: "/project-1"
   },
   {
-    name: "Dashboard UI",
-    type: "Web App",
-    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    name: "NexChat",
+    type: "AI Chat App",
+    image: "https://images.unsplash.com/photo-1676299081847-824916de030a",
     slug: "/project-2"
   },
   {
-    name: "Mobile App",
-    type: "Mobile App",
-    image: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8",
+    name: "SBI Banking System",
+    type: "Full Stack",
+    image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3",
     slug: "/project-3"
   },
   {
-    name: "E-Commerce Store",
-    type: "Full Stack",
-    image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d",
+    name: "Stitch",
+    type: "E-Commerce",
+    image: "https://images.unsplash.com/photo-1512436991641-6745cdb1723f",
     slug: "/project-4"
   },
   {
-    name: "Portfolio Website",
-    type: "Frontend",
-    image: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6",
+    name: "Animated Website",
+    type: "Three.js / Frontend",
+    image: "https://images.unsplash.com/photo-1633356122544-f134324a6cee",
     slug: "/project-5"
   },
   {
-    name: "Chat Application",
-    type: "Real-time App",
-    image: "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+    name: "Mega Project",
+    type: "Interactive Experience",
+    image: "https://images.unsplash.com/photo-1535223289827-42f1e9919769",
     slug: "/project-6"
   }
 ];
