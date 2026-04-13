@@ -85,29 +85,31 @@ export default function Agence() {
 
     images[0].onload = render;
 
-    gsap.to(imageSeq, {
-      frame: FRAME_COUNT - 1,
-      snap: "frame",
-      ease: "none",
-      scrollTrigger: {
-        scrub: 0.15,
-        trigger: "#page canvas",
-        start: "top top",
-        end: "600% top",
-        scroller: main,
-      },
-      onUpdate: render,
-    });
+   // Canvas scroll animation
+gsap.to(imageSeq, {
+  frame: FRAME_COUNT - 1,
+  snap: "frame",
+  ease: "none",
+  scrollTrigger: {
+    scrub: 0.15,
+    trigger: "#page canvas",
+    start: "top top",
+    end: "800% top", // ← 600% se 800% karo
+    scroller: main,
+  },
+  onUpdate: render,
+});
 
-    ScrollTrigger.create({
-      trigger: "#page canvas",
-      pin: true,
-      scroller: main,
-      start: "top top",
-      end: "600% top",
-    });
+// Canvas pin
+ScrollTrigger.create({
+  trigger: "#page canvas",
+  pin: true,
+  scroller: main,
+  start: "top top",
+  end: "800% top", // ← yahan bhi
+});
 
-    ["#page1", "#page2", "#page3"].forEach((sel) => {
+    ["#page1", "#page2", "#page3", "#page4"].forEach((sel) => {
       gsap.to(sel, {
         scrollTrigger: {
           trigger: sel,
@@ -154,7 +156,7 @@ export default function Agence() {
       `}</style>
 
       <div id="nav" className="flex items-center justify-between h-[7%] w-full fixed z-[99] px-[30px]">
-        <h3 className="text-[22px] tracking-[1px]">Who I am</h3>
+        <h3 className="text-[22px] tracking-[1px]">Anikate's PortFolio</h3>
         <button className="px-[20px] py-[10px] rounded-full bg-black text-white text-[14px] tracking-[1px]">
           Resume Here
         </button>
@@ -165,9 +167,9 @@ export default function Agence() {
         <div id="page" className="relative h-screen w-screen bg-[#f1f1f1]">
 
           <div id="loop" className="flex absolute top-[30%] h-[25%] w-full text-[100px] whitespace-nowrap overflow-hidden">
-            <h1><b>FULL STACK</b> MERN <b><i>DEVELOPER</i></b> BUILDING <span>SCALABLE</span> WEB <span><i>APPLICATIONS.</i></span></h1>
-            <h1><b>FULL STACK</b> MERN <b><i>DEVELOPER</i></b> BUILDING <span>SCALABLE</span> WEB <span><i>APPLICATIONS.</i></span></h1>
-            <h1><b>FULL STACK</b> MERN <b><i>DEVELOPER</i></b> BUILDING <span>SCALABLE</span> WEB <span><i>APPLICATIONS.</i></span></h1>
+            <h1><b>FULL STACK</b> MERN <b><i>DEVELOPER</i> </b> BUILDING <span>SCALABLE</span> WEB <span><i>APPLICATIONS.</i></span></h1>
+            <h1><b>FULL STACK</b> MERN <b><i>DEVELOPER</i> </b> BUILDING <span>SCALABLE</span> WEB <span><i>APPLICATIONS.</i></span></h1>
+            <h1><b>FULL STACK</b> MERN <b><i>DEVELOPER</i> </b> BUILDING <span>SCALABLE</span> WEB <span><i>APPLICATIONS.</i></span></h1>
           </div>
 
           <h3 className="absolute top-[55%] left-[5%] text-[14px] text-[#7c7c7c] tracking-[1px]">
@@ -191,7 +193,7 @@ export default function Agence() {
               HTML • CSS • JS<br />
               REACT • TAILWIND • SCSS<br />
               TYPESCRIPT
-            </h1>
+            </h1> 
           </div>
 
           <div id="left-text" className="absolute top-[50%] right-[10%] text-right">
@@ -229,6 +231,39 @@ export default function Agence() {
 
         <div id="page3" className="relative h-screen w-screen bg-[#f1f1f1]">
 
+  <div className="absolute top-[15%] left-[10%]">
+    <h3 className="text-[#7c7c7c] text-[14px] tracking-[1px]">SELECTED WORKS</h3>
+    <h1 className="text-[60px] leading-[1.3]">PROJECTS</h1>
+  </div>
+
+  <div className="absolute top-[35%] left-[10%] right-[10%]">
+
+    <div className="flex justify-between items-center border-t border-black py-5">
+      <h1 className="text-[40px]">AI BATTLE ARENA</h1>
+      <h3 className="text-[#7c7c7c] text-[14px] tracking-[1px]">GENERATIVE AI / WEB APP</h3>
+    </div>
+
+    <div className="flex justify-between items-center border-t border-black py-5">
+      <h1 className="text-[40px]">NEXCHAT</h1>
+      <h3 className="text-[#7c7c7c] text-[14px] tracking-[1px]">AI CHATBOT / FULL STACK</h3>
+    </div>
+
+    <div className="flex justify-between items-center border-t border-black py-5">
+      <h1 className="text-[40px]">SBI BANKING SYSTEM</h1>
+      <h3 className="text-[#7c7c7c] text-[14px] tracking-[1px]">FULL STACK / MERN</h3>
+    </div>
+
+    <div className="flex justify-between items-center border-t border-b border-black py-5">
+      <h1 className="text-[40px]">ORBITAL — 3D WEB</h1>
+      <h3 className="text-[#7c7c7c] text-[14px] tracking-[1px]">THREE.JS / FRONTEND</h3>
+    </div>
+
+  </div>
+
+        </div>
+
+        <div id="page4" className="relative h-screen w-screen bg-[#f1f1f1]">
+
           <div id="text3" className="absolute top-[40%] right-[10%] text-right">
             <h3 className="text-[#7c7c7c] text-[14px] tracking-[1px]">CONTACT</h3>
 
@@ -250,6 +285,6 @@ export default function Agence() {
         </div>
 
       </div>
-    </>
+    </> 
   );
 }
